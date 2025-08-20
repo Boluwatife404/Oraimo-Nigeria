@@ -1,0 +1,569 @@
+ 
+Hot & New
+Best Seller
+New Arrival
+ 
+Products
+ 
+Support
+
+
+ 
+  
+Shopping Cart
+
+Your cart is empty
+
+oraimo products lifestyle
+3.8 flashsale
+oraimo spacebuds earbuds airpods
+oraimo africa's 1st tws and snart watch brand
+930original-gtm
+oraimo video smart watch
+
+
+Sign in
+
+Register & Get Points >
+My Order
+Personal Information
+My Wish
+My Explorer Points
+Coupons Center
+Address Management
+Product Reviews
+
+
+New Arrival
+
+
+New Flagship
+SpaceBuds Hybrid ANC True Wireless Earbuds Customized Voice Prompt
+
+
+New Arrival
+BoomPop Lite ENC Over-Ear Wireless Headphones
+4.9
+
+(123)
+BoomPop Lite ENC Over-Ear Wireless Headphones
+ 60-Hour Long Playtime
+
+ Charge 10 Mins, Play 600 Mins
+
+Learn More Add to Cart
+New Arrival
+PowerJet 130 27600mAh 130W Power Bank
+4.8
+
+(205)
+PowerJet 130 27600mAh 130W Power Bank
+ 130W Type-C Fast Charging
+
+ Power Laptop & Phone at Once
+
+₦ 79,500 ₦ 99,000
+
+Learn More Add to Cart
+Smart Clipper 2 Professional Hair Clipper
+4.9
+
+(6723)
+Smart Clipper 2 Professional Hair Clipper
+ 2.5 hrs Runtime
+
+ Precise Blades for All Hair Types
+
+
+Learn More Add to Cart
+FreePods 3C ENC True Wireless Earbuds
+4.8
+
+(6336)
+FreePods 3C ENC True Wireless Earbuds
+ 36-Hr Long Playtime
+
+ 4-mic ENC HD Voice in Calls
+
+₦ 26,900 ₦ 45,400
+
+Learn More Add to Cart
+
+4.8
+
+(8184)
+Traveler 4 20000mAh 10.5W Power Bank
+ 5V 2.1A Fast Charging
+
+ LED Torch
+eShop Exclusive
+SmartIron 1740W Portable Electric Iron
+4.9
+
+(228)
+SmartIron 1740W Portable Electric Iron
+ 6 Variable Steam Levels
+
+ 180° Foldable Handle
+
+₦ 53,900 ₦ 63,000
+
+Learn More Add to Cart
+PowerBox 300 Lit 30000mAh 15W Power Bank
+4.9
+
+(2427)
+PowerBox 300 Lit 30000mAh 15W Power Bank
+ 15W Type-C IN & OUT
+
+ LED Torch
+
+₦ 30,900 ₦ 44,300
+
+Learn More Add to Cart
+New Arrival
+Watch Nova AM 2.01" AMOLED Screen Curved Cover Smart Watch
+4.8
+
+(555)
+Watch Nova AM 2.01" AMOLED Screen Curved Cover Smart Watch
+ 2.01" AMOLED Screen
+
+ Sleek Design Curved Cover
+
+₦ 45,500 ₦ 61,700
+
+Learn More Add to Cart
+New Arrival
+PowerJet 130 27600mAh 130W Power Bank
+4.8
+
+(205)
+PowerJet 130 27600mAh 130W Power Bank
+ 130W Type-C Fast Charging
+
+ Power Laptop & Phone at Once
+
+₦ 79,500 ₦ 99,000
+
+Learn More Add to Cart
+Smart Clipper 2 Professional Hair Clipper
+4.9
+
+(6723)
+Smart Clipper 2 Professional Hair Clipper
+ 2.5 hrs Runtime
+
+ Precise Blades for All Hair Types
+
+₦ 36,500 ₦ 47,300
+
+Learn More Add to Cart
+FreePods 3C ENC True Wireless Earbuds
+4.8
+
+(6336)
+FreePods 3C ENC True Wireless Earbuds
+ 36-Hr Long Playtime
+
+ 4-mic ENC HD Voice in Calls
+
+₦ 26,900 ₦ 45,400
+
+Learn More Add to Cart
+Traveler 4 20000mAh 10.5W Power Bank
+4.8
+
+(8184)
+Traveler 4 20000mAh 10.5W Power Bank
+ 5V 2.1A Fast Charging
+
+ LED Torch
+
+₦ 17,000 ₦ 22,000
+
+Learn More Add to Cart
+FreePods Neo Half In Ear True Wireless Earbuds
+4.8
+
+(698)
+FreePods Neo Half In Ear True Wireless Earbuds
+ 50-hr Long Playtime
+
+ Sound360 Spatial Audio
+
+
+
+L
+
+
+
+     <style>
+            .carousel-item {
+                text-align: center;
+            }
+            .product-img {
+                width: 100px; /* Small images */
+                height: 100px;
+                object-fit: cover;
+                margin-bottom: 10px;
+            }
+            .product-card {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                padding: 10px;
+                max-width: 200px;
+            }
+        </style>
+
+
+
+
+
+    <div class="col-12 d-flex row-cols-md-3 g-4 p-lg-4" class="carousel slide" data-bs-ride="carousel">
+        <div class="col" class="carousel-inner">
+            <div class="card h-100">
+                <img src="/images//OHP-317-BLACK.png" class="card-img-top" alt="...">
+                <!-- <div class="card-img-overlay">
+                <h5 class="card-title text-light">Audio</h5>
+              </div> -->
+                <div class="card-body">
+                    <h5 class="card-title">BoomPop Lite ENC Over-Ear Wireless Headphones</h5>
+                    <p class="card-text">60-Hour Long Playtime</p>
+                    <p class="card-text">Charge 10 Mins, Play 600 Mins</p>
+                    <p class="card-momi">
+                    <h2 class="card-money">₦ 30,900 </h2>₦ 37,000</p>
+                    <!-- <h2 class="card-money">₦ 30,900 </h2> -->
+                    <button class="btn btn-primary">Learn More</button>
+                    <button>Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <div class="card h-100">
+                <img src="/images/OSW-851H.png" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Watch 5 Lite 2.01" HD IP68 Smart Watch</h5>
+                    <p class="card-text"> 2.01" HD Screen</p>
+                    <P class="card-text"> HD Voice in Calls</P>
+                    <p class="card-momi">
+                    <h2 class="card-money">₦ 17,500</h2>₦ 23,000</p>
+                    <button class="btn btn-primary">Learn More</button>
+                    <button>Add to Cart</button>
+                </div>
+                <!-- <div class="card-footer">
+              <small class="text-body-secondary">Last updated 3 mins ago</small>
+            </div> -->
+            </div>
+        </div>
+        <div class="col">
+            <div class="card h-100">
+                <img src="/images/OTW-630.png" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">SpaceBuds Hybrid ANC True Wireless Earbuds Customized Voice Prompt</h5>
+                    <p class="card-text">50dB Hybrid ANC Noise Cancellation</p>
+                    <P class="card-text"> Personalized Lighting Effect</P>
+                    <p class="card-momi">
+                    <h2 class="card-money">₦ 45,900</h2>₦ 57,200</p>
+                    <button class="btn btn-primary">Learn More</button>
+                    <button>Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <div class="card h-100">
+                <img src="/images/opb-p204d-black.png" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Traveler 3 Lit 27000mAh 15W Power Bank</h5>
+                    <p class="card-text">Universal Compatibility</p>
+                    <P class="card-text">LED Torch</P>
+                    <p class="card-momi">
+                    <h2 class="card-money">₦ 24,900</h2>₦ 39,900</p>
+                    <button class="btn btn-primary">Learn More</button>
+                    <button>Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        
+        
+       
+    </div>
+    </div>
+
+
+    <div class="card text-bg-dark">
+  <div class="card-img-overlay">
+    <button class="btn ">New Arrival</button>
+  </div>
+</div>
+
+
+
+New Arrival
+
+Watch Pro X 1.43'' Amoled IP68 Smart Watch with 2 Replaceable Watch Cases & Straps
+Watch Pro X 1.43'' Amoled IP68 Smart Watch with 2 Replaceable Watch Cases & Straps
+ Up to 12-Day Usage Time
+
+ Anti-scratch Panda Glass
+
+₦ 136,900 ₦ 210,000
+
+Learn More Add to Cart
+ New Arrival
+
+
+FLASH SALE
+CyberVac 180W Wireless Stick Vacuum Cleaner
+5.0
+
+Learn More Add to Cart
+ New Arrival
+NightElfs 300mAh Sensor Night Light 2PCs
+5.0
+
+(1)
+NightElfs 300mAh Sensor Night Light 2PCs
+ Magnetic Design
+
+ Soft light & Not Blinding
+
+₦ 28,900 ₦ 36,000
+
+Learn More Add to Cart
+ New Arrival
+LumiGo 300 Lumens Emergency Light 2PCs
+5.0
+
+(3)
+LumiGo 300 Lumens Emergency Light 2PCs
+ 2 Adjustable Brightness Levels
+
+ 300 Lumens Brightness
+
+₦ 31,900 ₦ 38,000
+
+Learn More Add to Cart
+ New Arrival
+OmniBlend 4-in-1-Blender
+4.6
+
+(11)
+OmniBlend 4-in-1-Blender
+ 4-in-1 Multifunctional
+
+ Durable Copper Motor
+
+₦ 109,000 ₦ 132,000
+
+Learn More Add to Cart
+ New Arrival
+MistGlow Aroma Diffuser 120ml
+4.5
+
+(7)
+MistGlow Aroma Diffuser 120ml
+ 7-Color Projection Mood Light
+
+ 8 Sound Modes
+
+₦ 59,900 ₦ 72,000
+
+Learn More Add to Cart
+ New Arrival
+BoomPop Lite ENC Over-Ear Wireless Headphones
+4.9
+
+(125)
+BoomPop Lite ENC Over-Ear Wireless Headphones
+ 60-Hour Long Playtime
+
+ Charge 10 Mins, Play 600 Mins
+
+₦ 30,900 ₦ 37,000
+
+Learn More Add to Cart
+ New Arrival
+Watch Pro NT 1.43" AMOLED AI Powered Smart Watch
+5.0
+
+(2)
+Watch Pro NT 1.43" AMOLED AI Powered Smart Watch
+ oraimo AI
+
+ Forged Carbon Bezel
+
+₦ 173,000 ₦ 199,000
+
+Learn More Add to Cart
+ New Arrival
+SmartStripLights 2M Colorful Smart Strip Lights
+5.0
+
+(11)
+SmartStripLights 2M Colorful Smart Strip Lights
+ Neon Light Effect and Colors
+
+ Timer Setting
+
+₦ 38,900 ₦ 50,000
+
+Learn More Add to Cart
+ New Arrival
+Toast 22.5 Byte 10000mAh 22.5W Power Bank
+5.0
+
+(5)
+Toast 22.5 Byte 10000mAh 22.5W Power Bank
+ PD&QC 3.0 Compatible
+
+ Charge Phone to 60% in 30 Mins
+
+₦ 19,900 ₦ 29,900
+
+Learn More Add to Cart
+ New Arrival
+PowerGaN 36 Pro 36W Wall Charger Kit
+4.9
+
+(102)
+PowerGaN 36 Pro 36W Wall Charger Kit
+ 1000+ Devices Compatibility
+
+ USB-A & Type-C Dual Fast Charge Output
+
+₦ 17,900 ₦ 23,500
+
+Learn More Add to Cart
+ New Arrival
+SmartAirFryer 2 3.5L 1500W Touch Control Air Fryer
+4.8
+
+(7)
+SmartAirFryer 2 3.5L 1500W Touch Control Air Fryer
+ Smart Touch Control
+
+ 1500W Efficient Cooking
+
+₦ 101,900 ₦ 115,900
+
+Learn More Add to Cart
+ New Arrival
+SmartSandwichMaker Plus 1200W with Detachable Cooking Plates
+4.8
+
+(10)
+SmartSandwichMaker Plus 1200W with Detachable Cooking Plates
+ 8-Slice Sandwich Maker
+
+ Detachable Cooking Plates
+
+₦ 90,900 ₦ 111,500
+
+Learn More Add to 
+
+
+
+
+ <!-- <div class=" oneyear">
+        <img src="/images/icon-1-year-m.svg" alt="" class="img-fluid p-0" width="30%">
+        <div class="card-img-overlay">
+            <h3 class="newarrivall"> WHY BUY FROM oraimo no.1 1 YEAR WARRANTY, ONLY REPLACE NO REPAIR</h3>
+        </div> -->
+        <!-- <div class="oraimoocollorgreeen">
+            <div class="img-coontainer text-center">
+                <img src="/images/Africa-NO.1-en.svg" class="img-fluid" alt="..." id="scrollImage">
+            </div>
+        </div> -->
+    <!-- <script>
+        window.addEventListener("scroll", function () {
+            let scrollTop = window.scrollY;
+            let img = document.getElementById("scrollImage");
+    
+            if (scrollTop > 50) {
+                img.style.width = "50%";  /* Make it smaller */
+            } else {
+                img.style.width = "100%"; /* Full screen */
+            }
+    
+            if (scrollTop > 150) {
+                img.style.width = "30%"; /* Extra small */
+            }
+    
+            if (scrollTop > 300) {
+                img.style.width = "20%"; /* XX-Small */
+            }
+        });
+    </script> -->
+
+    
+/* .img-containerr {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    transition: height 0.5s ease-in-out, width 0.5s ease-in-out;
+}
+
+#scrollImage {
+    width: 100%;
+    max-width: 1200px;
+    height: auto;
+    transition: all 0.5s ease-in-out;
+} */
+
+/* .img-coontainer {
+    position: sticky;
+    top: 0;
+    width: 30%;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: white;
+    transition: transform 0.5s ease-in-out;
+}
+
+.img-coontainer {
+    width: 100% 100% 100% 100%;
+    max-width: 1200px;
+    margin-left: 20%;
+    height: auto;
+    transition: transform 0.5s ease-in-out;
+}
+
+@media (max-width: 1200px) {
+    .img-coontainerr {
+        transform: scale(0.9);
+    }
+}
+
+@media (max-width: 992px) {
+    .img-coontainer {
+        transform: scale(0.8);
+    }
+}
+
+@media (max-width: 768px) {
+    .img-coontainer {
+        transform: scale(0.6);
+    }
+}
+
+@media (max-width: 576px) {
+    .img-coontainer {
+        transform: scale(0.4);
+    }
+} */
+/* .oneyear {
+    padding-left: -100px;
+    margin-bottom: -00px;
+    margin-left: -260px;
+} 
+
